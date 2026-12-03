@@ -1,0 +1,13 @@
+Control de accesos conectado: quién entra y cuándo
+
+Implementa un control de accesos conectado con QR, tarjetas y bitácora en tiempo real. Protege tus instalaciones y conoce quién entra a tu negocio.
+
+→ La libreta en recepción no protege tu negocio
+→ Códigos QR dinámicos para visitas y contratistas
+→ Tarjetas RFID y biometría: cuándo conviene cada una
+→ Bitácora en tiempo real y reglas de negocio
+→ Pasos para modernizar el control de accesos de tu empresa
+
+Completo en owneria.mx/blog/control-de-accesos-conectado-quien-entra-y-cuando
+
+#controldeaccesos #controldeaccesosqr #registrodeentradasysalidas #bitacoradeaccesos #controldeaccesoempresarial #dueñosdenegocio
