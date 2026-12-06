@@ -1,0 +1,13 @@
+Mantenimiento de apps tras el lanzamiento: cómo proteger tu inversión
+
+Aprende cómo organizar el mantenimiento de apps tras el lanzamiento: actualizaciones de sistemas operativos, seguridad, tiendas de apps y mejoras de negocio.
+
+→ El costo oculto de creer que una aplicación se mantiene sola
+→ Los cuatro pilares del mantenimiento de apps
+→ La conexión con servidores y servicios de terceros
+→ De la corrección de errores a la evolución del negocio
+→ Pasos para armar un plan de mantenimiento preventivo
+
+Completo en owneria.mx/blog/mantenimiento-de-apps-tras-el-lanzamiento-como-proteger-tu-inversion
+
+#mantenimientodeapps #soportetecnicodesoftware #seguridadenappsmoviles #desarrollodeappsparapymes #dueñosdenegocio #automatizacion
