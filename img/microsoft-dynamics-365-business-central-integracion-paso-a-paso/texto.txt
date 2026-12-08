@@ -1,0 +1,13 @@
+Microsoft Dynamics 365 Business Central: integración paso a paso
+
+Aprende cómo conectar la API de Microsoft Dynamics 365 Business Central con ventas, bancos y reportes para eliminar tareas manuales en tu empresa.
+
+→ La API de Business Central: qué es y qué te permite mover
+→ Conectar ventas: de la cotización al pedido sin doble captura
+→ Conectar el banco: cobranza al día y conciliación bancaria
+→ Conectar reportes: números claros para tomar decisiones
+→ Paso a paso: cómo planear la integración Business Central en tu…
+
+Completo en owneria.mx/blog/microsoft-dynamics-365-business-central-integracion-paso-a-paso
+
+#integracionbusinesscentral #conectarerpconbancos #apibusinesscentralventas #dueñosdenegocio #automatizacion #inteligenciaartificial
