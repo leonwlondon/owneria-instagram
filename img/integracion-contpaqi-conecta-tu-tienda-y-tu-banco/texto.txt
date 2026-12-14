@@ -1,0 +1,12 @@
+Integración Contpaqi: conecta tu tienda y tu banco
+
+Aprende cómo lograr una integración Contpaqi con tu tienda en línea y banco para automatizar facturación, inventario y conciliación sin recapturas.
+
+→ Las rutas técnicas para una integración Contpaqi
+→ Qué procesos sí se pueden automatizar entre tu tienda y tu banco
+→ Limitaciones y retos reales que debes considerar
+→ Pasos para planear la conexión en tu negocio
+
+Completo en owneria.mx/blog/integracion-contpaqi-conecta-tu-tienda-y-tu-banco
+
+#integracioncontpaqi #automatizarcontabilidadpyme #conciliacionbancariacontpaqi #sdkcontpaqiecommerce #dueñosdenegocio #automatizacion
