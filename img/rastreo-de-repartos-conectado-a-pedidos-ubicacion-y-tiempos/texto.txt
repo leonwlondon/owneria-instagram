@@ -1,0 +1,12 @@
+Rastreo de repartos conectado a pedidos: ubicación y tiempos
+
+Aprende a implementar el rastreo de repartos conectado a tus pedidos. Muestra ubicación, calcula tiempos y avisa a tus clientes de forma automática.
+
+→ El problema del GPS aislado: ver vehículos no es ver pedidos
+→ Ubicación en tiempo real y tiempos estimados de entrega
+→ La importancia del rastreo de repartos con aviso automático al cliente
+→ Pasos para conectar tu flotilla con tu sistema de ventas
+
+Completo en owneria.mx/blog/rastreo-de-repartos-conectado-a-pedidos-ubicacion-y-tiempos
+
+#rastreoderepartos #seguimientodepedidos #tiemposdeentrega #notificacionesaclientes #logisticapyme #dueñosdenegocio
