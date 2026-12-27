@@ -88,5 +88,11 @@
     "formato": "dato",
     "banco": false,
     "fecha": "2026-12-26T19:00:43.435Z"
+  },
+  "banco:pregunta-ventas": {
+    "media": "17926006041244430",
+    "formato": "reel",
+    "banco": true,
+    "fecha": "2026-12-27T06:48:50.946Z"
   }
 }
