@@ -1,0 +1,7 @@
+API: La puerta por la que un sistema le pide datos a otro, o le pide que haga algo, sin que una persona copie y pegue.
+
+Ejemplo: Tu tienda en línea le avisa a tu ERP de cada venta en el momento.
+
+Glosario del dueño.
+
+#dueñosdenegocio #automatizacion #inteligenciaartificial #pymesmexico #owneria
