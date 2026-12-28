@@ -106,5 +106,11 @@
     "formato": "dato",
     "banco": true,
     "fecha": "2026-12-28T07:35:28.705Z"
+  },
+  "tablero-multisucursal-comparar-sin-esperar-el-cierre": {
+    "media": "18009759837001329",
+    "formato": "carrusel",
+    "banco": false,
+    "fecha": "2026-12-28T23:55:56.102Z"
   }
 }
