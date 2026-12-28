@@ -100,5 +100,11 @@
     "formato": "reel",
     "banco": false,
     "fecha": "2026-12-27T19:07:03.115Z"
+  },
+  "banco:glosario-api": {
+    "media": "18136317736692315",
+    "formato": "dato",
+    "banco": true,
+    "fecha": "2026-12-28T07:35:28.705Z"
   }
 }
