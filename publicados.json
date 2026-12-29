@@ -118,5 +118,11 @@
     "formato": "dato",
     "banco": true,
     "fecha": "2026-12-29T07:49:10.585Z"
+  },
+  "app-para-escuelas-avisos-accesos-y-pagos": {
+    "media": "17928327660457495",
+    "formato": "reel",
+    "banco": false,
+    "fecha": "2026-12-29T21:35:04.121Z"
   }
 }
