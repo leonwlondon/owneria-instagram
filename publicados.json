@@ -124,5 +124,11 @@
     "formato": "reel",
     "banco": false,
     "fecha": "2026-12-29T21:35:04.121Z"
+  },
+  "banco:hecho-02": {
+    "media": "18190920130422392",
+    "formato": "dato",
+    "banco": true,
+    "fecha": "2026-12-30T07:29:37.474Z"
   }
 }
