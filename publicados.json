@@ -130,5 +130,11 @@
     "formato": "dato",
     "banco": true,
     "fecha": "2026-12-30T07:29:37.474Z"
+  },
+  "pantallas-digitales-en-sucursal-control-desde-un-solo-lugar": {
+    "media": "18157759138556193",
+    "formato": "carrusel",
+    "banco": false,
+    "fecha": "2026-12-30T20:52:56.607Z"
   }
 }
