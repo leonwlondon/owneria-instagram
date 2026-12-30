@@ -1,0 +1,7 @@
+Monedero por contrato
+
+El cliente paga un año, el proveedor cobra cada mes: el sistema calcula lo que toca pagar y cuadra al peso contra su factura.
+
+Uno de los sistemas que ya construí.
+
+#dueñosdenegocio #automatizacion #inteligenciaartificial #pymesmexico #owneria
