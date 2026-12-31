@@ -142,5 +142,11 @@
     "formato": "reel",
     "banco": true,
     "fecha": "2026-12-31T07:36:07.435Z"
+  },
+  "complemento-de-pago-el-que-mas-se-olvida": {
+    "media": "18086709344773512",
+    "formato": "dato",
+    "banco": false,
+    "fecha": "2026-12-31T20:59:51.352Z"
   }
 }
