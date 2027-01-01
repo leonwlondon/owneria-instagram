@@ -1,0 +1,7 @@
+ERP: El sistema donde vive la operación: inventario, compras, ventas, costos y contabilidad.
+
+Ejemplo: SAP Business One, Odoo o Microsoft Dynamics.
+
+Glosario del dueño.
+
+#dueñosdenegocio #automatizacion #inteligenciaartificial #pymesmexico #owneria
