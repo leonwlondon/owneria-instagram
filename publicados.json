@@ -154,5 +154,11 @@
     "formato": "dato",
     "banco": true,
     "fecha": "2027-01-01T07:46:24.552Z"
+  },
+  "conciliacion-bancaria-automatica-adios-a-cuadrar-depositos-a-mano": {
+    "media": "18112724294367445",
+    "formato": "reel",
+    "banco": false,
+    "fecha": "2027-01-01T21:33:25.118Z"
   }
 }
