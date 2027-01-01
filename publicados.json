@@ -148,5 +148,11 @@
     "formato": "dato",
     "banco": false,
     "fecha": "2026-12-31T20:59:51.352Z"
+  },
+  "banco:glosario-erp": {
+    "media": "18111964049568426",
+    "formato": "dato",
+    "banco": true,
+    "fecha": "2027-01-01T07:46:24.552Z"
   }
 }
