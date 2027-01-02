@@ -160,5 +160,11 @@
     "formato": "reel",
     "banco": false,
     "fecha": "2027-01-01T21:33:25.118Z"
+  },
+  "banco:idea-02": {
+    "media": "18029648012718703",
+    "formato": "dato",
+    "banco": true,
+    "fecha": "2027-01-02T07:21:35.244Z"
   }
 }
